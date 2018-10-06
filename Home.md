@@ -12,7 +12,7 @@ To contact us: msumacm@mnstate.edu
 * Web-master : <a href="https://github.com/humphreyja" target="_blank">Jake Humphrey</a>
 
 ###Association for Computing Machinery
-- to become a MSUM ACM Member : contact Anthony Nemmaoui-Ferre at nemmaouian@mnstate.edu
+- to become a MSUM ACM Member : contact Kyle Dahn
 - to become an official ACM member ($19/year):  <a href="http://www.acm.org/membership/join-acm" target="_blank">Join ACM</a><br>
 - ACM useful links : 
  + <a href="https://www.acm.org/" target="_blank">Official website</a><br>
