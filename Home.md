@@ -5,7 +5,7 @@ Our weekly meeting are in **Bridges 163** at **11:15AM** every **Wednesday**
 To contact us: msumacm@mnstate.edu
 
 ###Current officers
-* President : <a href="https://github.com/AnthonyFerre" target="_blank">Anthony Ferre</a>
+* President : <a href="https://github.com/MoonWolf125" target="_blank">Kyle Dahn</a>
 * Vice-President : <a href="https://github.com/KyleBerthiaume" target="_blank">Kyle Berthiaume</a>
 * Treasurer : <a href="https://github.com/meyerpa" target="_blank">Paige Meyer</a>
 * Secretary : <a href="https://github.com/payanan" target="_blank">Angel Payan</a>
