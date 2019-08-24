@@ -4,10 +4,10 @@ Our weekly meeting are in **Bridges 163** at **11:15AM** every **Wednesday**
 
 To contact us: msumacm@mnstate.edu
 
-###Current Officers
+### Current Officers
 * Pending
 
-###Previous Officers
+### Previous Officers
 * Presidents
    * <a href="https://github.com/MoonWolf125" target="_blank">Kyle Dahn</a>
    * <a href="https://github.com/russell13192" target="_blank">George Murray</a>
